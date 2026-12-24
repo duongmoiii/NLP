@@ -1,0 +1,32 @@
+[
+  {
+    "id": "diacritic-shortcut",
+    "title": "Gõ tắt & thiếu dấu",
+    "category": "Gõ tắt / thiếu dấu",
+    "text": "Hôm nay tôi đi hc ở trương đại hoc và ko kịp làm bài tập môn xử lí ngôn ngữ tự nhiên."
+  },
+  {
+    "id": "consonant-confusion",
+    "title": "Nhầm phụ âm đầu (s/x, ch/tr)",
+    "category": "Phụ âm đầu",
+    "text": "Chúng ta cần xắp sếp lịch kiểm cha lại để đảm bảo sác xuất lỗi thấp và dữ liệu chính sác."
+  },
+  {
+    "id": "hoi-nga-mix",
+    "title": "Nhầm dấu hỏi / ngã",
+    "category": "Dấu thanh",
+    "text": "Mình muốn sữa lỗi chính tả và chia sẽ thêm tài liệu tham khão về kỹ năng viết văn."
+  },
+  {
+    "id": "context-vocab",
+    "title": "Dùng sai từ ngữ cảnh",
+    "category": "Ngữ cảnh / dùng từ",
+    "text": "Sinh viên nên giành thời gian chao dồi từ vựng để bài báo cáo được rành mạch và xâu sắc hơn."
+  },
+  {
+    "id": "clean-control",
+    "title": "Câu chuẩn (kiểm tra báo sai)",
+    "category": "Câu chuẩn",
+    "text": "Hệ thống kiểm tra từ vựng tiếng Việt hoạt động ổn định trên cả dữ liệu thực tế và mô hình huấn luyện từ Google Colab."
+  }
+]

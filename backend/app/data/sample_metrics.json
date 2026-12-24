@@ -1,0 +1,51 @@
+{
+  "source": "demo_placeholder",
+  "dataset": "nguyenthanhasia/vsec-vietnamese-spell-correction",
+  "test_samples": 500,
+  "note": "Đây là số liệu minh họa tạm thời để kiểm tra giao diện Dashboard. Sau khi chạy colab/VN_SpellCheck_Colab.ipynb và chép metrics.json vào thư mục models/, biểu đồ sẽ tự động hiển thị kết quả huấn luyện thật.",
+  "hyperparameters": {
+    "model_name": "VietAI/vit5-base",
+    "epochs": 3,
+    "batch_size": 8,
+    "grad_accum": 4,
+    "learning_rate": 3e-05,
+    "max_length": 128,
+    "seed": 42,
+    "train_size": 0,
+    "val_size": 0
+  },
+  "models": {
+    "baseline": {
+      "name": "Baseline (Levenshtein + Bigram)",
+      "detection": { "precision": 0.68, "recall": 0.59, "f1": 0.63 },
+      "correction": { "precision": 0.61, "recall": 0.52, "f1": 0.56 },
+      "exact_match": 0.44,
+      "cer": 0.048,
+      "wer": 0.142,
+      "latency_ms": 6.4,
+      "model_size_mb": 4.2,
+      "error_breakdown": [
+        { "error_type": "diacritic", "label_vi": "Sai dấu thanh / thiếu dấu", "total": 180, "fixed": 108, "fix_rate": 0.6 },
+        { "error_type": "consonant_confusion", "label_vi": "Nhầm phụ âm đầu", "total": 120, "fixed": 62, "fix_rate": 0.52 },
+        { "error_type": "typo", "label_vi": "Gõ sai / gõ tắt", "total": 140, "fixed": 91, "fix_rate": 0.65 },
+        { "error_type": "context", "label_vi": "Lỗi từ vựng / ngữ cảnh", "total": 90, "fixed": 24, "fix_rate": 0.27 }
+      ]
+    },
+    "transformer": {
+      "name": "Transformer (VietAI/vit5-base)",
+      "detection": { "precision": 0.89, "recall": 0.86, "f1": 0.87 },
+      "correction": { "precision": 0.85, "recall": 0.82, "f1": 0.83 },
+      "exact_match": 0.76,
+      "cer": 0.017,
+      "wer": 0.056,
+      "latency_ms": 118.5,
+      "model_size_mb": 528.0,
+      "error_breakdown": [
+        { "error_type": "diacritic", "label_vi": "Sai dấu thanh / thiếu dấu", "total": 180, "fixed": 162, "fix_rate": 0.9 },
+        { "error_type": "consonant_confusion", "label_vi": "Nhầm phụ âm đầu", "total": 120, "fixed": 101, "fix_rate": 0.84 },
+        { "error_type": "typo", "label_vi": "Gõ sai / gõ tắt", "total": 140, "fixed": 119, "fix_rate": 0.85 },
+        { "error_type": "context", "label_vi": "Lỗi từ vựng / ngữ cảnh", "total": 90, "fixed": 66, "fix_rate": 0.73 }
+      ]
+    }
+  }
+}
